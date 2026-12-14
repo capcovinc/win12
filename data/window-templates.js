@@ -1596,7 +1596,7 @@ const windowMarkup = `	<div class="window defender" data-min-width="800" style="
 			<p data-i18n="wsa.name">手机连接 (适用于 Android™️ 的 Windows 子系统)</p>
 			<div>
 				<a class="a wbtg red" onclick="hidewin('wsa')"><i class="bi bi-x-lg"></i></a>
-				<a class="a wbtg max" style="pointer-events: none;color: #777;"><i class="bi bi-app"></i></a>
+				<a class="a wbtg max" onclick="maxwin('wsa')><i class="bi bi-app"></i></a>
 				<a class="a wbtg" onclick="minwin('wsa')"><i class="bi bi-dash-lg"></i></a>
 			</div>
 		</div>
